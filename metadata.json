@@ -1,0 +1,6 @@
+{
+  "name": "Daily Flow",
+  "description": "تطبيق مهام يومية أنيق مع مؤقت بومودورو مخصص بألوان برتقالية وريشية مريحة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
